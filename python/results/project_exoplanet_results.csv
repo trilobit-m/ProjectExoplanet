@@ -1,0 +1,2 @@
+﻿tic_id,status,n_curves,n_points,time_span_days,bls_period,bls_power,tls_period,tls_sde,tls_t0,tls_duration,tls_depth,tls_transit_count,period_difference,periods_agree
+150428135,ANALYZED,1,18279,27.880479470108412,7.428366455594894,13.692201276425251,8.049222922103494,6.269400610761801,1332.0415061803642,0.05134448040821794,0.9987337348803169,3,0.08022650702998887,False
